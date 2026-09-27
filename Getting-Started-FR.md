@@ -20,7 +20,7 @@ Handbook est un plugin Obsidian qui installe des packs de jeux déclaratifs depu
 3. Choisissez la dernière release, un tag ou une branche, puis cliquez **Save and check**.
 4. Sélectionnez le pack installé dans **Game mode**. Plus tard, cliquez **Check for update** sur la ligne de sa source pour vérifier et installer une nouvelle release ou révision. Si la source suit un tag fixe, utilisez **Edit** pour choisir un autre tag.
 
-Sous **Game mode**, **Handbook release** indique la version du plugin et du schéma embarqué ; **Active game pack** indique la version du pack et la release ou révision de sa source installée dans le coffre. Mettez le plugin à jour avec BRAT ; vérifiez la source du pack avec **Check for update**. Le contrôle **Validate installed packs**, dans **Advanced**, vérifie les fichiers locaux sans télécharger de mise à jour.
+Avant les choix du jeu, **Installed versions** regroupe les numéros de version de Handbook, du pack actif et du schéma embarqué. Les sources se gèrent dans la section **Schema sources** : mettez le plugin à jour avec BRAT et vérifiez un pack avec **Check for update**. Le contrôle **Validate installed packs**, dans **Advanced**, vérifie les fichiers locaux sans télécharger de mise à jour.
 
 Handbook lit `handbook.json`, valide les `pack.json` annoncés et installe leurs ressources déclarées. L'installation remplace le catalogue de cette source d'un seul coup. La recherche réseau ne démarre qu'après une action explicite d'installation ou de vérification. Les notes, packs personnels et préférences restent dans le coffre.
 
