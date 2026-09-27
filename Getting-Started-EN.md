@@ -18,9 +18,11 @@ Handbook is an Obsidian plugin that installs declarative game packs from public 
 1. Open **Settings → Handbook → Schema sources → Add source**.
 2. Enter the public GitHub repository as `owner/repository`.
 3. Choose latest release, a tag, or a branch, then click **Save and check**.
-4. Select the installed pack under **Game mode**. Later, use **Save and check** or **Reload installed schemas** to refresh the source.
+4. Select the installed pack under **Game mode**. Later, click **Check for update** on its source row to check and install a newer release or revision. If the source follows a fixed tag, use **Edit** to choose another tag.
 
-Handbook reads `handbook.json`, validates its listed `pack.json` files, and installs declared assets. Installation replaces that source's catalogue atomically. Network checks run only after an explicit **Install** or **Check** action. Notes, personal packs, and preferences stay in the vault.
+Below **Game mode**, **Handbook release** shows the plugin and bundled schema versions; **Active game pack** shows the pack version and the source release or revision installed in the vault. Update the plugin through BRAT; check the pack source with **Check for update**. **Validate installed packs** under **Advanced** checks local files without downloading updates.
+
+Handbook reads `handbook.json`, validates its listed `pack.json` files, and installs declared assets. Installation replaces that source's catalogue atomically. Network checks run only after an explicit install or check action. Notes, personal packs, and preferences stay in the vault.
 
 ## Set the appearance
 
